@@ -26,16 +26,16 @@ Optional follow-ups: **Review → Document**.
 ```
 SKILL.md                              # the skill (loaded by the agent)
 references/prompts.md                 # copy-paste prompts per phase
-assets/explore-plan-code-command.md   # drop-in /explore-plan-code slash command
+assets/explore-plan-code-test-command.md   # drop-in /explore-plan-code-test slash command
 ```
 
 ## Install
 
-- **As a skill**: place this directory under `~/.claude/skills/explore-plan-code/`
+- **As a skill**: place this directory under `~/.claude/skills/explore-plan-code-test/`
   (or your project's `.claude/skills/`). The agent invokes it automatically when a
-  task matches, or on demand via `/explore-plan-code`.
-- **As a slash command**: copy `assets/explore-plan-code-command.md` to
-  `.claude/commands/explore-plan-code.md` and run `/explore-plan-code <task>`.
+  task matches, or on demand via `/explore-plan-code-test`.
+- **As a slash command**: copy `assets/explore-plan-code-test-command.md` to
+  `.claude/commands/explore-plan-code-test.md` and run `/explore-plan-code-test <task>`.
 
 ## When to use
 

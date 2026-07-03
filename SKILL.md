@@ -1,5 +1,5 @@
 ---
-name: explore-plan-code
+name: explore-plan-code-test
 description: >-
   Structured Explore → Plan → Code workflow that forces an agent to gather real
   codebase context and produce a reviewable plan BEFORE writing any code. Use for
@@ -78,5 +78,5 @@ Add when warranted: **Review** (self-assess the diff vs. project standards) and
 **Document** (audit trails / change logs for regulated work). Core sequence never
 changes.
 
-A drop-in slash command lives in `assets/explore-plan-code-command.md` — copy it to
-`.claude/commands/` to invoke with `/explore-plan-code`.
+A drop-in slash command lives in `assets/explore-plan-code-test-command.md` — copy it to
+`.claude/commands/` to invoke with `/explore-plan-code-test`.

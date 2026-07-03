@@ -1,9 +1,9 @@
 ---
-description: Run the Explore → Plan → Code workflow on a task
+description: Run the Explore → Plan → Code → Test workflow on a task
 argument-hint: <task description>
 ---
 
-You will complete the task **$ARGUMENTS** using the Explore → Plan → Code
+You will complete the task **$ARGUMENTS** using the Explore → Plan → Code → Test
 workflow. Follow the phases strictly and never cross a phase boundary early.
 
 ## Phase 1 — EXPLORE (no solutions, no code)
