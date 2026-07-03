@@ -1,6 +1,6 @@
 # explore-plan-code-skill
 
-An agent skill encoding the **Explore → Plan → Code → Test** workflow: gather real
+An agent skill encoding the **Explore, Plan, Code and Test** workflow: gather real
 codebase context and produce a reviewable plan *before* writing any code, then
 verify the result.
 
